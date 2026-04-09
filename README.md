@@ -1,2 +1,2 @@
 # AlinaSofragiu
-It's more than just a hobby
+This is my webpage about my hobby: art conservation and restoration.
