@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f4ee;
+  color: #2f2f2f;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px 50px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.3rem;
+  margin-bottom: 15px;
+  color: #5a3e2b;
+}
+
+.intro {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  text-align: left;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.gallery {
+  margin: 30px 0;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  border-radius: 10px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.centered-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.facts {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  color: #5a3e2b;
+}
+
+ol {
+  padding-left: 22px;
+  line-height: 1.8;
+}
